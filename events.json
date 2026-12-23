@@ -1,583 +1,464 @@
 [
-  {
-    "name": "the New Orleans Bowl",
-    "kind": "sports",
-    "icao": "KNEW",
-    "startUtc": "2026-12-23T19:00:00Z",
-    "detail": "College football: Louisiana vs. Jacksonville State at Caesars Superdome."
-  },
-  {
-    "name": "the Poinsettia Bowl",
-    "kind": "sports",
-    "icao": "KSAN",
-    "startUtc": "2026-12-24T00:30:00Z",
-    "detail": "College football: Stanford vs. Oregon State at Snapdragon Stadium."
-  },
-  {
-    "name": "the Hawai'i Bowl",
-    "kind": "sports",
-    "icao": "PHNL",
-    "startUtc": "2026-12-25T00:00:00Z",
-    "detail": "College football: San Diego State vs. UNLV at the Ching Athletics Complex in Honolulu."
-  },
-  {
-    "name": "the Texans-Eagles Christmas Eve game",
-    "kind": "sports",
-    "icao": "KPNE",
-    "startUtc": "2026-12-25T01:15:00Z",
-    "detail": "An NFL regular-season game at Lincoln Financial Field in Philadelphia."
-  },
-  {
-    "name": "the Spurs-Knicks Christmas Day game",
-    "kind": "sports",
-    "icao": "KTEB",
-    "startUtc": "2026-12-25T17:00:00Z",
-    "detail": "Part of the NBA's Christmas Day schedule, in New York."
-  },
-  {
-    "name": "the Packers-Bears Christmas Day game",
-    "kind": "sports",
-    "icao": "KMDW",
-    "startUtc": "2026-12-25T18:00:00Z",
-    "detail": "An NFL regular-season game at Soldier Field in Chicago."
-  },
-  {
-    "name": "the Heat-Celtics Christmas Day game",
-    "kind": "sports",
-    "icao": "KBED",
-    "startUtc": "2026-12-25T19:30:00Z",
-    "detail": "Part of the NBA's Christmas Day schedule, in Boston."
-  },
-  {
-    "name": "the Bills-Broncos Christmas Day game",
-    "kind": "sports",
-    "icao": "KAPA",
-    "startUtc": "2026-12-25T21:30:00Z",
-    "detail": "An NFL regular-season game at Empower Field at Mile High in Denver."
-  },
-  {
-    "name": "the 76ers-Lakers Christmas Day game",
-    "kind": "sports",
-    "icao": "KVNY",
-    "startUtc": "2026-12-25T22:00:00Z",
-    "detail": "Part of the NBA's Christmas Day schedule, in Los Angeles."
-  },
-  {
-    "name": "the Boxing Day Test",
-    "kind": "sports",
-    "icao": "YMEN",
-    "startUtc": "2026-12-25T23:30:00Z",
-    "endUtc": "2026-12-30T07:00:00Z",
-    "detail": "Australia play New Zealand at the Melbourne Cricket Ground."
-  },
-  {
-    "name": "the Thunder-Timberwolves Christmas Day game",
-    "kind": "sports",
-    "icao": "KSTP",
-    "startUtc": "2026-12-26T01:00:00Z",
-    "detail": "Part of the NBA's Christmas Day schedule, in Minneapolis."
-  },
-  {
-    "name": "the Rams-Seahawks Christmas night game",
-    "kind": "sports",
-    "icao": "KBFI",
-    "startUtc": "2026-12-26T01:15:00Z",
-    "detail": "An NFL regular-season game at Lumen Field in Seattle."
-  },
-  {
-    "name": "the start of the Sydney Hobart Yacht Race",
-    "kind": "sports",
-    "icao": "YSSY",
-    "startUtc": "2026-12-26T02:00:00Z",
-    "detail": "The 628-nautical-mile ocean race starts on Sydney Harbour."
-  },
-  {
-    "name": "the Nuggets-Warriors Christmas Day game",
-    "kind": "sports",
-    "icao": "KOAK",
-    "startUtc": "2026-12-26T03:30:00Z",
-    "detail": "Part of the NBA's Christmas Day schedule, in San Francisco."
-  },
-  {
-    "name": "the Spengler Cup",
-    "kind": "sports",
-    "icao": "LSZS",
-    "startUtc": "2026-12-26T14:00:00Z",
-    "endUtc": "2026-12-31T17:00:00Z",
-    "detail": "An international ice hockey tournament in Davos."
-  },
-  {
-    "name": "the King George VI Chase",
-    "kind": "sports",
-    "icao": "EGLF",
-    "startUtc": "2026-12-26T15:00:00Z",
-    "detail": "A Grade 1 jump race at Kempton Park on Boxing Day."
-  },
-  {
-    "name": "the Pinstripe Bowl",
-    "kind": "sports",
-    "icao": "KTEB",
-    "startUtc": "2026-12-26T17:00:00Z",
-    "detail": "College football: Virginia vs. Northwestern at Yankee Stadium."
-  },
-  {
-    "name": "the Fenway Bowl",
-    "kind": "sports",
-    "icao": "KBED",
-    "startUtc": "2026-12-26T19:00:00Z",
-    "detail": "College football: James Madison vs. Pitt at Fenway Park."
-  },
-  {
-    "name": "the 2027 World Junior Ice Hockey Championship",
-    "kind": "sports",
-    "icao": "CYEG",
-    "startUtc": "2026-12-26T19:00:00Z",
-    "endUtc": "2027-01-06T04:00:00Z",
-    "detail": "The under-20 world championship, shared by Edmonton and Red Deer."
-  },
-  {
-    "name": "the Newcastle-Manchester City match",
-    "kind": "sports",
-    "icao": "EGNT",
-    "startUtc": "2026-12-26T20:00:00Z",
-    "detail": "A Premier League match at St James' Park."
-  },
-  {
-    "name": "the Commanders-Vikings game",
-    "kind": "sports",
-    "icao": "KSTP",
-    "startUtc": "2026-12-27T01:00:00Z",
-    "detail": "An NFL regular-season game at U.S. Bank Stadium in Minneapolis."
-  },
-  {
-    "name": "the Manchester United-Nottingham Forest match",
-    "kind": "sports",
-    "icao": "EGCC",
-    "startUtc": "2026-12-27T16:30:00Z",
-    "detail": "A Premier League match at Old Trafford."
-  },
-  {
-    "name": "the Chargers-Dolphins game",
-    "kind": "sports",
-    "icao": "KOPF",
-    "startUtc": "2026-12-27T18:00:00Z",
-    "detail": "An NFL regular-season game at Hard Rock Stadium in Miami Gardens."
-  },
-  {
-    "name": "the Patriots-Jets game",
-    "kind": "sports",
-    "icao": "KTEB",
-    "startUtc": "2026-12-27T18:00:00Z",
-    "detail": "An NFL regular-season game at MetLife Stadium."
-  },
-  {
-    "name": "the Trans-Siberian Orchestra show in Washington",
-    "kind": "concert",
-    "icao": "KIAD",
-    "startUtc": "2026-12-27T20:00:00Z",
-    "detail": "Two performances at Capital One Arena."
-  },
-  {
-    "name": "the 49ers-Chiefs game",
-    "kind": "sports",
-    "icao": "KMKC",
-    "startUtc": "2026-12-27T21:25:00Z",
-    "detail": "An NFL regular-season game at Arrowhead Stadium in Kansas City."
-  },
-  {
-    "name": "the Beyond the Valley festival",
-    "kind": "festival",
-    "icao": "YMEN",
-    "startUtc": "2026-12-28T07:00:00Z",
-    "endUtc": "2027-01-01T07:00:00Z",
-    "detail": "A multi-day camping and music festival in Victoria."
-  },
-  {
-    "name": "the Lost Paradise festival",
-    "kind": "festival",
-    "icao": "YSSY",
-    "startUtc": "2026-12-28T07:00:00Z",
-    "endUtc": "2027-01-01T07:00:00Z",
-    "detail": "A multi-day music festival in Glenworth Valley, north of Sydney."
-  },
-  {
-    "name": "the World Cup ski races in Bormio",
-    "kind": "sports",
-    "icao": "LIME",
-    "startUtc": "2026-12-28T17:00:00Z",
-    "endUtc": "2026-12-29T17:00:00Z",
-    "detail": "Men's downhill and super-G races."
-  },
-  {
-    "name": "the Four Hills Tournament opener in Oberstdorf",
-    "kind": "sports",
-    "icao": "EDJA",
-    "startUtc": "2026-12-28T17:00:00Z",
-    "endUtc": "2026-12-29T17:00:00Z",
-    "detail": "The first stop of the ski jumping tournament."
-  },
-  {
-    "name": "the Holiday Bowl",
-    "kind": "sports",
-    "icao": "KSAN",
-    "startUtc": "2026-12-28T22:00:00Z",
-    "detail": "College football: Duke vs. Arizona at Snapdragon Stadium."
-  },
-  {
-    "name": "the Giants-Lions Monday night game",
-    "kind": "sports",
-    "icao": "KPTK",
-    "startUtc": "2026-12-29T01:15:00Z",
-    "detail": "An NFL regular-season game at Ford Field in Detroit."
-  },
-  {
-    "name": "the Trans-Siberian Orchestra show in Toronto",
-    "kind": "concert",
-    "icao": "CYYZ",
-    "startUtc": "2026-12-29T20:00:00Z",
-    "detail": "Two performances at Scotiabank Arena."
-  },
-  {
-    "name": "the Pop-Tarts Bowl",
-    "kind": "sports",
-    "icao": "KORL",
-    "startUtc": "2026-12-29T22:30:00Z",
-    "detail": "College football: Oklahoma State vs. Clemson at Camping World Stadium."
-  },
-  {
-    "name": "the Alamo Bowl",
-    "kind": "sports",
-    "icao": "KSAT",
-    "startUtc": "2026-12-30T02:00:00Z",
-    "detail": "College football: Houston vs. Oregon at the Alamodome."
-  },
-  {
-    "name": "the Music City Bowl",
-    "kind": "sports",
-    "icao": "KBNA",
-    "startUtc": "2026-12-30T20:00:00Z",
-    "detail": "College football: Penn State vs. Kentucky at Nissan Stadium."
-  },
-  {
-    "name": "the Aston Villa-Liverpool match",
-    "kind": "sports",
-    "icao": "EGBB",
-    "startUtc": "2026-12-30T20:15:00Z",
-    "detail": "A Premier League match at Villa Park."
-  },
-  {
-    "name": "Phish's New Year's run",
-    "kind": "concert",
-    "icao": "KTEB",
-    "startUtc": "2026-12-30T23:00:00Z",
-    "endUtc": "2027-01-03T04:00:00Z",
-    "detail": "Four nights at Madison Square Garden."
-  },
-  {
-    "name": "the Lights All Night festival",
-    "kind": "festival",
-    "icao": "KDAL",
-    "startUtc": "2026-12-31T00:00:00Z",
-    "endUtc": "2027-01-01T05:00:00Z",
-    "detail": "A two-day electronic music festival in Dallas."
-  },
-  {
-    "name": "the Fiesta Bowl",
-    "kind": "sports",
-    "icao": "KSDL",
-    "startUtc": "2026-12-31T00:30:00Z",
-    "detail": "A College Football Playoff quarterfinal at State Farm Stadium in Glendale."
-  },
-  {
-    "name": "the Decadence Colorado festival",
-    "kind": "festival",
-    "icao": "KAPA",
-    "startUtc": "2026-12-31T01:00:00Z",
-    "endUtc": "2027-01-01T06:00:00Z",
-    "detail": "A two-day electronic music festival in Denver."
-  },
-  {
-    "name": "Katy Perry's New Year's Eve show in Dubai",
-    "kind": "concert",
-    "icao": "OMDW",
-    "startUtc": "2026-12-31T14:00:00Z",
-    "detail": "A gala dinner and concert at Atlantis, The Palm."
-  },
-  {
-    "name": "Diljit Dosanjh's New Year's Eve show in Abu Dhabi",
-    "kind": "concert",
-    "icao": "OMAD",
-    "startUtc": "2026-12-31T14:00:00Z",
-    "detail": "An arena concert on Yas Island."
-  },
-  {
-    "name": "the ReliaQuest Bowl",
-    "kind": "sports",
-    "icao": "KTPA",
-    "startUtc": "2026-12-31T17:00:00Z",
-    "detail": "College football: Florida vs. Nebraska at Raymond James Stadium."
-  },
-  {
-    "name": "the New Year's ski jumping in Garmisch-Partenkirchen",
-    "kind": "sports",
-    "icao": "EDMO",
-    "startUtc": "2026-12-31T17:00:00Z",
-    "endUtc": "2027-01-01T17:00:00Z",
-    "detail": "The second stop of the Four Hills Tournament."
-  },
-  {
-    "name": "the Las Vegas Bowl",
-    "kind": "sports",
-    "icao": "KLAS",
-    "startUtc": "2026-12-31T20:45:00Z",
-    "detail": "College football: USC vs. Ole Miss at Allegiant Stadium."
-  },
-  {
-    "name": "New Year's Eve in St Barts",
-    "kind": "other",
-    "icao": "TNCM",
-    "startUtc": "2026-12-31T22:00:00Z",
-    "endUtc": "2027-01-01T04:30:00Z",
-    "detail": "Superyachts and fireworks at Gustavia harbor; St Maarten is the nearest long runway."
-  },
-  {
-    "name": "the 2027 NHL Winter Classic",
-    "kind": "sports",
-    "icao": "KSLC",
-    "startUtc": "2026-12-31T23:00:00Z",
-    "detail": "The Utah Mammoth host the Colorado Avalanche outdoors at Rice-Eccles Stadium."
-  },
-  {
-    "name": "Nashville's New Year's Eve Big Bash",
-    "kind": "concert",
-    "icao": "KBNA",
-    "startUtc": "2026-12-31T23:30:00Z",
-    "detail": "A free outdoor concert at Bicentennial Capitol Mall State Park."
-  },
-  {
-    "name": "the Texas Bowl",
-    "kind": "sports",
-    "icao": "KHOU",
-    "startUtc": "2027-01-01T00:30:00Z",
-    "detail": "College football: Baylor vs. Missouri at NRG Stadium."
-  },
-  {
-    "name": "the Ravens-Bengals New Year's Eve game",
-    "kind": "sports",
-    "icao": "KLUK",
-    "startUtc": "2027-01-01T01:15:00Z",
-    "detail": "An NFL regular-season game at Paycor Stadium in Cincinnati."
-  },
-  {
-    "name": "the Countdown NYE festival",
-    "kind": "festival",
-    "icao": "KSBD",
-    "startUtc": "2027-01-01T02:00:00Z",
-    "endUtc": "2027-01-02T07:00:00Z",
-    "detail": "A two-day electronic music festival in San Bernardino."
-  },
-  {
-    "name": "the Zamna festival in Tulum",
-    "kind": "festival",
-    "icao": "MMUN",
-    "startUtc": "2027-01-01T03:00:00Z",
-    "endUtc": "2027-01-11T04:00:00Z",
-    "detail": "Six nights of electronic music in the jungle south of Playa del Carmen."
-  },
-  {
-    "name": "Alex Warren's New Year's Eve show",
-    "kind": "concert",
-    "icao": "KHND",
-    "startUtc": "2027-01-01T04:00:00Z",
-    "detail": "At the Colosseum at Caesars Palace in Las Vegas."
-  },
-  {
-    "name": "the Backstreet Boys New Year's Eve show",
-    "kind": "concert",
-    "icao": "KLAS",
-    "startUtc": "2027-01-01T06:00:00Z",
-    "detail": "Part of the group's residency at Sphere."
-  },
-  {
-    "name": "the United Cup",
-    "kind": "sports",
-    "icao": "YPPH",
-    "startUtc": "2027-01-01T10:00:00Z",
-    "endUtc": "2027-01-10T10:00:00Z",
-    "detail": "A mixed-team tennis event held in Perth and Sydney."
-  },
-  {
-    "name": "the Vienna Philharmonic New Year's Concert",
-    "kind": "concert",
-    "icao": "LOWW",
-    "startUtc": "2027-01-01T10:15:00Z",
-    "detail": "Held in the Golden Hall of the Musikverein."
-  },
-  {
-    "name": "the Rose Parade",
-    "kind": "festival",
-    "icao": "KBUR",
-    "startUtc": "2027-01-01T16:00:00Z",
-    "detail": "Flower-covered floats and marching bands parade through Pasadena."
-  },
-  {
-    "name": "the Cotton Bowl",
-    "kind": "sports",
-    "icao": "KDAL",
-    "startUtc": "2027-01-01T17:00:00Z",
-    "detail": "A College Football Playoff quarterfinal at AT&T Stadium in Arlington."
-  },
-  {
-    "name": "the New Mexico governor's swearing-in",
-    "kind": "political",
-    "icao": "KSAF",
-    "startUtc": "2027-01-01T19:00:00Z",
-    "detail": "Held at the Santa Fe Community Convention Center."
-  },
-  {
-    "name": "the Peach Bowl",
-    "kind": "sports",
-    "icao": "KPDK",
-    "startUtc": "2027-01-01T21:00:00Z",
-    "detail": "A College Football Playoff quarterfinal at Mercedes-Benz Stadium in Atlanta."
-  },
-  {
-    "name": "the Sugar Mas Grand Parade in St Kitts",
-    "kind": "festival",
-    "icao": "TKPK",
-    "startUtc": "2027-01-01T22:00:00Z",
-    "detail": "The main parade of the St Kitts and Nevis national carnival."
-  },
-  {
-    "name": "the Rose Bowl Game",
-    "kind": "sports",
-    "icao": "KBUR",
-    "startUtc": "2027-01-02T01:00:00Z",
-    "detail": "A College Football Playoff quarterfinal in Pasadena."
-  },
-  {
-    "name": "the World Cup ski races in Kranjska Gora",
-    "kind": "sports",
-    "icao": "LJLJ",
-    "startUtc": "2027-01-02T17:00:00Z",
-    "endUtc": "2027-01-03T17:00:00Z",
-    "detail": "Men's giant slalom and slalom races."
-  },
-  {
-    "name": "the Espanyol-Barcelona match",
-    "kind": "sports",
-    "icao": "LEBL",
-    "startUtc": "2027-01-02T20:00:00Z",
-    "detail": "A La Liga city derby."
-  },
-  {
-    "name": "the Brisbane International",
-    "kind": "sports",
-    "icao": "YBBN",
-    "startUtc": "2027-01-03T08:00:00Z",
-    "endUtc": "2027-01-10T08:00:00Z",
-    "detail": "A tennis tournament at the Queensland Tennis Centre."
-  },
-  {
-    "name": "the ASSA economics annual meeting",
-    "kind": "conference",
-    "icao": "KIAD",
-    "startUtc": "2027-01-03T13:00:00Z",
-    "endUtc": "2027-01-05T20:00:00Z",
-    "detail": "A three-day meeting of economists in Washington, DC."
-  },
-  {
-    "name": "the Real Madrid-Getafe match",
-    "kind": "sports",
-    "icao": "LEMD",
-    "startUtc": "2027-01-03T15:15:00Z",
-    "detail": "A La Liga match in Madrid."
-  },
-  {
-    "name": "the World Darts Championship final",
-    "kind": "sports",
-    "icao": "EGGW",
-    "startUtc": "2027-01-03T18:00:00Z",
-    "detail": "The final night at Alexandra Palace in London."
-  },
-  {
-    "name": "the Lions-Bears game",
-    "kind": "sports",
-    "icao": "KMDW",
-    "startUtc": "2027-01-03T21:25:00Z",
-    "detail": "An NFL regular-season game at Soldier Field in Chicago."
-  },
-  {
-    "name": "the New Year's Test",
-    "kind": "sports",
-    "icao": "YSSY",
-    "startUtc": "2027-01-03T23:30:00Z",
-    "endUtc": "2027-01-08T07:00:00Z",
-    "detail": "Australia play New Zealand at the Sydney Cricket Ground."
-  },
-  {
-    "name": "the Critics Choice Awards",
-    "kind": "other",
-    "icao": "KVNY",
-    "startUtc": "2027-01-04T00:00:00Z",
-    "detail": "A film and television awards show at Barker Hangar in Santa Monica."
-  },
-  {
-    "name": "the Eagles-49ers Sunday night game",
-    "kind": "sports",
-    "icao": "KSJC",
-    "startUtc": "2027-01-04T01:20:00Z",
-    "detail": "An NFL regular-season game at Levi's Stadium in Santa Clara."
-  },
-  {
-    "name": "the California governor's inauguration",
-    "kind": "political",
-    "icao": "KSAC",
-    "startUtc": "2027-01-04T18:30:00Z",
-    "detail": "Held at the State Capitol in Sacramento."
-  },
-  {
-    "name": "the Wisconsin governor's inauguration",
-    "kind": "political",
-    "icao": "KMSN",
-    "startUtc": "2027-01-05T00:00:00Z",
-    "detail": "Held at the State Capitol in Madison."
-  },
-  {
-    "name": "the Texans-Packers Monday night game",
-    "kind": "sports",
-    "icao": "KGRB",
-    "startUtc": "2027-01-05T01:15:00Z",
-    "detail": "An NFL regular-season game at Lambeau Field in Green Bay."
-  },
-  {
-    "name": "the Nevada governor's inauguration",
-    "kind": "political",
-    "icao": "KRNO",
-    "startUtc": "2027-01-05T02:00:00Z",
-    "detail": "Held in Carson City."
-  },
-  {
-    "name": "the Four Hills Tournament finale in Bischofshofen",
-    "kind": "sports",
-    "icao": "LOWS",
-    "startUtc": "2027-01-05T17:00:00Z",
-    "endUtc": "2027-01-06T17:00:00Z",
-    "detail": "The last stop of the ski jumping tournament."
-  },
-  {
-    "name": "the Florida governor's inauguration",
-    "kind": "political",
-    "icao": "KTLH",
-    "startUtc": "2027-01-05T23:00:00Z",
-    "detail": "Held in Tallahassee."
-  },
-  {
-    "name": "CES 2027",
-    "kind": "conference",
-    "icao": "KLAS",
-    "startUtc": "2027-01-06T18:00:00Z",
-    "endUtc": "2027-01-10T00:00:00Z",
-    "detail": "A consumer technology trade show; it fills hotels across Las Vegas."
-  }
+ {
+  "name": "the Packers–Bears Christmas Day game",
+  "kind": "sports",
+  "icao": "KMDW",
+  "startUtc": "2026-12-25T18:00:00Z",
+  "detail": "NFL Christmas Day game at Soldier Field in Chicago."
+ },
+ {
+  "name": "the Bills–Broncos Christmas Day game",
+  "kind": "sports",
+  "icao": "KAPA",
+  "startUtc": "2026-12-25T21:30:00Z",
+  "detail": "NFL Christmas Day game at Empower Field at Mile High in Denver."
+ },
+ {
+  "name": "the Rams–Seahawks Christmas night game",
+  "kind": "sports",
+  "icao": "KBFI",
+  "startUtc": "2026-12-26T01:15:00Z",
+  "detail": "NFL Christmas night game in Seattle."
+ },
+ {
+  "name": "the Spurs–Knicks Christmas Day game",
+  "kind": "sports",
+  "icao": "KTEB",
+  "startUtc": "2026-12-25T17:00:00Z",
+  "detail": "NBA Finals rematch at Madison Square Garden."
+ },
+ {
+  "name": "the Heat–Celtics Christmas Day game",
+  "kind": "sports",
+  "icao": "KBED",
+  "startUtc": "2026-12-25T19:30:00Z",
+  "detail": "NBA Christmas Day game in Boston."
+ },
+ {
+  "name": "the 76ers–Lakers Christmas Day game",
+  "kind": "sports",
+  "icao": "KVNY",
+  "startUtc": "2026-12-25T22:00:00Z",
+  "detail": "NBA Christmas Day game in Los Angeles."
+ },
+ {
+  "name": "the Thunder–Timberwolves Christmas Day game",
+  "kind": "sports",
+  "icao": "KSTP",
+  "startUtc": "2026-12-26T01:00:00Z",
+  "detail": "NBA Christmas Day game in Minneapolis."
+ },
+ {
+  "name": "the Nuggets–Warriors Christmas Day game",
+  "kind": "sports",
+  "icao": "KOAK",
+  "startUtc": "2026-12-26T03:30:00Z",
+  "detail": "NBA Christmas Day game at Chase Center in San Francisco."
+ },
+ {
+  "name": "the Pinstripe Bowl",
+  "kind": "sports",
+  "icao": "KTEB",
+  "startUtc": "2026-12-26T17:00:00Z",
+  "detail": "Virginia vs. Northwestern at Yankee Stadium."
+ },
+ {
+  "name": "the Fenway Bowl",
+  "kind": "sports",
+  "icao": "KBED",
+  "startUtc": "2026-12-26T19:00:00Z",
+  "detail": "James Madison vs. Pittsburgh at Fenway Park."
+ },
+ {
+  "name": "the Duke's Mayo Bowl",
+  "kind": "sports",
+  "icao": "KJQF",
+  "startUtc": "2026-12-26T20:30:00Z",
+  "detail": "Illinois vs. North Carolina at Bank of America Stadium in Charlotte."
+ },
+ {
+  "name": "the Holiday Bowl",
+  "kind": "sports",
+  "icao": "KSAN",
+  "startUtc": "2026-12-28T22:00:00Z",
+  "detail": "Duke vs. Arizona at Snapdragon Stadium in San Diego."
+ },
+ {
+  "name": "the Alamo Bowl",
+  "kind": "sports",
+  "icao": "KSAT",
+  "startUtc": "2026-12-30T02:00:00Z",
+  "detail": "Houston vs. Oregon at the Alamodome."
+ },
+ {
+  "name": "the Gator Bowl",
+  "kind": "sports",
+  "icao": "KJAX",
+  "startUtc": "2026-12-30T16:30:00Z",
+  "detail": "Louisville vs. Auburn in Jacksonville."
+ },
+ {
+  "name": "the Music City Bowl",
+  "kind": "sports",
+  "icao": "KBNA",
+  "startUtc": "2026-12-30T20:00:00Z",
+  "detail": "Penn State vs. Kentucky at Nissan Stadium in Nashville."
+ },
+ {
+  "name": "the Fiesta Bowl playoff quarterfinal",
+  "kind": "sports",
+  "icao": "KGEU",
+  "startUtc": "2026-12-31T00:30:00Z",
+  "detail": "College Football Playoff quarterfinal, Miami vs. Utah, at State Farm Stadium."
+ },
+ {
+  "name": "the ReliaQuest Bowl",
+  "kind": "sports",
+  "icao": "KTPA",
+  "startUtc": "2026-12-31T17:00:00Z",
+  "detail": "Florida vs. Nebraska at Raymond James Stadium."
+ },
+ {
+  "name": "the Sun Bowl",
+  "kind": "sports",
+  "icao": "KELP",
+  "startUtc": "2026-12-31T19:00:00Z",
+  "detail": "SMU vs. UCLA in El Paso."
+ },
+ {
+  "name": "the Las Vegas Bowl",
+  "kind": "sports",
+  "icao": "KLAS",
+  "startUtc": "2026-12-31T20:45:00Z",
+  "detail": "USC vs. Ole Miss at Allegiant Stadium."
+ },
+ {
+  "name": "the Texas Bowl",
+  "kind": "sports",
+  "icao": "KHOU",
+  "startUtc": "2027-01-01T00:30:00Z",
+  "detail": "Baylor vs. Missouri in Houston."
+ },
+ {
+  "name": "the Cotton Bowl playoff quarterfinal",
+  "kind": "sports",
+  "icao": "KDAL",
+  "startUtc": "2027-01-01T17:00:00Z",
+  "detail": "College Football Playoff quarterfinal, Iowa vs. Notre Dame, at AT&T Stadium."
+ },
+ {
+  "name": "the Peach Bowl playoff quarterfinal",
+  "kind": "sports",
+  "icao": "KPDK",
+  "startUtc": "2027-01-01T21:00:00Z",
+  "detail": "College Football Playoff quarterfinal, BYU vs. Georgia, at Mercedes-Benz Stadium."
+ },
+ {
+  "name": "the Rose Bowl playoff quarterfinal",
+  "kind": "sports",
+  "icao": "KBUR",
+  "startUtc": "2027-01-02T01:00:00Z",
+  "detail": "College Football Playoff quarterfinal, Texas vs. Wake Forest, in Pasadena."
+ },
+ {
+  "name": "the Citrus Bowl",
+  "kind": "sports",
+  "icao": "KORL",
+  "startUtc": "2027-01-02T17:00:00Z",
+  "detail": "Oklahoma vs. Wisconsin at Camping World Stadium in Orlando."
+ },
+ {
+  "name": "the Liberty Bowl",
+  "kind": "sports",
+  "icao": "KMEM",
+  "startUtc": "2027-01-03T00:30:00Z",
+  "detail": "Iowa State vs. LSU in Memphis."
+ },
+ {
+  "name": "the Ravens–Bengals New Year's Eve game",
+  "kind": "sports",
+  "icao": "KLUK",
+  "startUtc": "2027-01-01T01:15:00Z",
+  "detail": "NFL Thursday night game at Paycor Stadium in Cincinnati."
+ },
+ {
+  "name": "the Commanders–Jaguars game",
+  "kind": "sports",
+  "icao": "KJAX",
+  "startUtc": "2027-01-02T21:30:00Z",
+  "detail": "NFL Saturday game in Jacksonville."
+ },
+ {
+  "name": "the Chiefs–Chargers game",
+  "kind": "sports",
+  "icao": "KVNY",
+  "startUtc": "2027-01-03T01:00:00Z",
+  "detail": "NFL Saturday night game at SoFi Stadium."
+ },
+ {
+  "name": "the Giants–Cowboys game",
+  "kind": "sports",
+  "icao": "KDAL",
+  "startUtc": "2027-01-03T18:00:00Z",
+  "detail": "NFL game at AT&T Stadium in Arlington."
+ },
+ {
+  "name": "the Bills–Dolphins game",
+  "kind": "sports",
+  "icao": "KOPF",
+  "startUtc": "2027-01-03T18:00:00Z",
+  "detail": "NFL game at Hard Rock Stadium."
+ },
+ {
+  "name": "the Vikings–Jets game",
+  "kind": "sports",
+  "icao": "KTEB",
+  "startUtc": "2027-01-03T18:00:00Z",
+  "detail": "NFL game at MetLife Stadium."
+ },
+ {
+  "name": "the Lions–Bears game",
+  "kind": "sports",
+  "icao": "KMDW",
+  "startUtc": "2027-01-03T21:25:00Z",
+  "detail": "NFL game at Soldier Field."
+ },
+ {
+  "name": "the Eagles–49ers game",
+  "kind": "sports",
+  "icao": "KSJC",
+  "startUtc": "2027-01-03T21:25:00Z",
+  "detail": "NFL game at Levi's Stadium in Santa Clara."
+ },
+ {
+  "name": "the Broncos–Patriots Sunday night game",
+  "kind": "sports",
+  "icao": "KBED",
+  "startUtc": "2027-01-04T01:20:00Z",
+  "detail": "NFL Sunday night game at Gillette Stadium."
+ },
+ {
+  "name": "the Texans–Packers Monday night game",
+  "kind": "sports",
+  "icao": "KGRB",
+  "startUtc": "2027-01-05T01:15:00Z",
+  "detail": "NFL Monday night game at Lambeau Field."
+ },
+ {
+  "name": "the 2027 NHL Winter Classic",
+  "kind": "sports",
+  "icao": "KSLC",
+  "startUtc": "2027-01-01T01:00:00Z",
+  "detail": "Utah Mammoth host the Colorado Avalanche outdoors at Rice-Eccles Stadium."
+ },
+ {
+  "name": "the 2027 World Junior Hockey Championship",
+  "kind": "sports",
+  "icao": "CYEG",
+  "startUtc": "2026-12-26T19:00:00Z",
+  "endUtc": "2027-01-06T05:00:00Z",
+  "detail": "Under-20 world hockey championship in Edmonton and Red Deer; the gold medal game is January 5."
+ },
+ {
+  "name": "the Spengler Cup",
+  "kind": "sports",
+  "icao": "LSZS",
+  "startUtc": "2026-12-26T14:00:00Z",
+  "endUtc": "2026-12-31T23:00:00Z",
+  "detail": "The oldest international ice hockey club tournament, in Davos."
+ },
+ {
+  "name": "the New Year's ski jump at Garmisch-Partenkirchen",
+  "kind": "sports",
+  "icao": "EDDM",
+  "startUtc": "2027-01-01T17:00:00Z",
+  "detail": "Second stage of the 75th Four Hills Tournament."
+ },
+ {
+  "name": "the Four Hills Tournament finale in Bischofshofen",
+  "kind": "sports",
+  "icao": "LOWS",
+  "startUtc": "2027-01-06T17:00:00Z",
+  "detail": "Final stage of the 75th Four Hills ski jumping tournament."
+ },
+ {
+  "name": "the Boxing Day Test",
+  "kind": "sports",
+  "icao": "YMEN",
+  "startUtc": "2026-12-25T23:30:00Z",
+  "endUtc": "2026-12-30T07:00:00Z",
+  "detail": "Australia vs. New Zealand Test cricket at the MCG."
+ },
+ {
+  "name": "the New Year's Test at the SCG",
+  "kind": "sports",
+  "icao": "YSSY",
+  "startUtc": "2027-01-03T23:30:00Z",
+  "endUtc": "2027-01-08T07:00:00Z",
+  "detail": "Australia vs. New Zealand Test cricket in Sydney."
+ },
+ {
+  "name": "the start of the Sydney Hobart Yacht Race",
+  "kind": "sports",
+  "icao": "YSSY",
+  "startUtc": "2026-12-26T02:00:00Z",
+  "detail": "The 81st race starts on Sydney Harbour at 1 pm on Boxing Day."
+ },
+ {
+  "name": "the 2027 United Cup",
+  "kind": "sports",
+  "icao": "YPPH",
+  "startUtc": "2027-01-01T10:00:00Z",
+  "endUtc": "2027-01-10T10:00:00Z",
+  "detail": "Mixed-team tennis event opening in Perth, with the final in Sydney."
+ },
+ {
+  "name": "the Brisbane International",
+  "kind": "sports",
+  "icao": "YBBN",
+  "startUtc": "2027-01-03T08:00:00Z",
+  "endUtc": "2027-01-10T10:00:00Z",
+  "detail": "ATP and WTA tennis tournament in Brisbane."
+ },
+ {
+  "name": "the PDC World Darts Championship final",
+  "kind": "sports",
+  "icao": "EGGW",
+  "startUtc": "2027-01-03T18:00:00Z",
+  "detail": "The final at Alexandra Palace in London."
+ },
+ {
+  "name": "the Newcastle–Manchester City Boxing Day match",
+  "kind": "sports",
+  "icao": "EGNT",
+  "startUtc": "2026-12-26T20:00:00Z",
+  "detail": "Premier League match at St James' Park."
+ },
+ {
+  "name": "the Hull City–Liverpool Boxing Day match",
+  "kind": "sports",
+  "icao": "EGNJ",
+  "startUtc": "2026-12-26T17:30:00Z",
+  "detail": "Premier League match in Hull."
+ },
+ {
+  "name": "the Crystal Palace–Arsenal match",
+  "kind": "sports",
+  "icao": "EGKB",
+  "startUtc": "2026-12-27T19:00:00Z",
+  "detail": "Premier League London derby at Selhurst Park."
+ },
+ {
+  "name": "the Leeds–Everton New Year's Day match",
+  "kind": "sports",
+  "icao": "EGNM",
+  "startUtc": "2027-01-01T20:00:00Z",
+  "detail": "The only Premier League match on New Year's Day."
+ },
+ {
+  "name": "Phish's New Year's run at Madison Square Garden",
+  "kind": "concert",
+  "icao": "KTEB",
+  "startUtc": "2026-12-31T00:30:00Z",
+  "endUtc": "2027-01-03T04:00:00Z",
+  "detail": "Four nights ending with the band's 100th show at the Garden."
+ },
+ {
+  "name": "the Backstreet Boys' New Year's Eve show at Sphere",
+  "kind": "concert",
+  "icao": "KLAS",
+  "startUtc": "2027-01-01T06:00:00Z",
+  "detail": "New Year's Eve show of their Sphere residency in Las Vegas."
+ },
+ {
+  "name": "the Vienna Philharmonic New Year's Concert",
+  "kind": "concert",
+  "icao": "LOWW",
+  "startUtc": "2027-01-01T10:15:00Z",
+  "detail": "Conducted by Tugan Sokhiev at the Musikverein."
+ },
+ {
+  "name": "Edinburgh's Hogmanay",
+  "kind": "festival",
+  "icao": "EGPH",
+  "startUtc": "2026-12-29T18:00:00Z",
+  "endUtc": "2027-01-01T02:00:00Z",
+  "detail": "Four days of New Year celebrations, with a street party and Underworld headlining on December 31."
+ },
+ {
+  "name": "the 2027 Rose Parade",
+  "kind": "festival",
+  "icao": "KBUR",
+  "startUtc": "2027-01-01T16:00:00Z",
+  "detail": "The 138th Rose Parade in Pasadena, themed \"Welcome\"."
+ },
+ {
+  "name": "Sydney's New Year's Eve fireworks",
+  "kind": "festival",
+  "icao": "YSSY",
+  "startUtc": "2026-12-31T07:00:00Z",
+  "endUtc": "2026-12-31T13:30:00Z",
+  "detail": "Fireworks over Sydney Harbour draw more than a million people."
+ },
+ {
+  "name": "New Year's Eve in Times Square",
+  "kind": "festival",
+  "icao": "KTEB",
+  "startUtc": "2026-12-31T23:00:00Z",
+  "endUtc": "2027-01-01T05:15:00Z",
+  "detail": "The ball drop and live concert in Times Square."
+ },
+ {
+  "name": "the 2027 Palm Springs International Film Festival",
+  "kind": "festival",
+  "icao": "KPSP",
+  "startUtc": "2027-01-08T02:00:00Z",
+  "endUtc": "2027-01-19T07:00:00Z",
+  "detail": "Opens with the Film Awards gala on January 7."
+ },
+ {
+  "name": "CES 2027",
+  "kind": "conference",
+  "icao": "KHND",
+  "startUtc": "2027-01-06T18:00:00Z",
+  "endUtc": "2027-01-10T00:00:00Z",
+  "detail": "The consumer technology show across Las Vegas, January 6 to 9."
+ },
+ {
+  "name": "the ASSA economics annual meeting",
+  "kind": "conference",
+  "icao": "KIAD",
+  "startUtc": "2027-01-03T13:00:00Z",
+  "endUtc": "2027-01-05T20:00:00Z",
+  "detail": "Annual meeting of the American Economic Association and allied groups in Washington, DC."
+ },
+ {
+  "name": "the opening of the 120th U.S. Congress",
+  "kind": "political",
+  "icao": "KIAD",
+  "startUtc": "2027-01-03T17:00:00Z",
+  "detail": "The new Congress convenes at the Capitol in Washington."
+ },
+ {
+  "name": "the Florida governor's inauguration",
+  "kind": "political",
+  "icao": "KTLH",
+  "startUtc": "2027-01-05T23:00:00Z",
+  "detail": "Inauguration of Florida's governor in Tallahassee."
+ },
+ {
+  "name": "the Connecticut inauguration",
+  "kind": "political",
+  "icao": "KBDL",
+  "startUtc": "2027-01-06T23:00:00Z",
+  "detail": "Inauguration of Connecticut's governor and state officers in Hartford."
+ },
+ {
+  "name": "the Mecum Kissimmee collector car auction",
+  "kind": "other",
+  "icao": "KISM",
+  "startUtc": "2027-01-05T13:00:00Z",
+  "endUtc": "2027-01-17T23:00:00Z",
+  "detail": "The world's largest collector car auction, about 4,500 vehicles."
+ }
 ]
